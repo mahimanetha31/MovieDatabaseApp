@@ -1,0 +1,18 @@
+.upcoming-page {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.upcoming-page h1 {
+  color: #032541;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .upcoming-page {
+    padding: 1rem;
+  }
+}

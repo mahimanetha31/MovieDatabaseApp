@@ -1,0 +1,158 @@
+.movie-detail-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  color: #333;
+  padding-bottom: 3rem;
+}
+
+.movie-backdrop {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+}
+
+.movie-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.backdrop-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(3, 37, 65, 0.8), transparent);
+}
+
+.movie-content {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  margin-top: -150px;
+  position: relative;
+  z-index: 2;
+}
+
+.movie-poster {
+  flex: 0 0 300px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.movie-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.movie-info {
+  flex: 1;
+}
+
+.movie-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.tagline {
+  font-style: italic;
+  color: #bbb;
+  margin-bottom: 1.5rem;
+}
+
+.movie-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #ddd;
+}
+
+.rating {
+  color: #f5c518;
+  font-weight: bold;
+}
+
+.genres {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.genre {
+  background-color: #01b4e4;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+}
+
+.overview {
+  margin-bottom: 3rem;
+}
+
+.overview h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.overview p {
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.cast-section {
+  padding: 0 2rem;
+}
+
+.cast-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #032541;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .movie-content {
+    flex-direction: column;
+    margin-top: -50px;
+  }
+  
+  .movie-poster {
+    flex: 0 0 auto;
+    width: 200px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .movie-backdrop {
+    height: 40vh;
+  }
+  
+  .movie-content {
+    padding: 1rem;
+  }
+  
+  .movie-info h1 {
+    font-size: 2rem;
+  }
+  
+  .cast-section {
+    padding: 0 1rem;
+  }
+  
+  .cast-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
